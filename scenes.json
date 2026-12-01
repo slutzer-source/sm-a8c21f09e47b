@@ -1,0 +1,256 @@
+{
+ "scenes": [
+  {
+   "id": "john-3-16",
+   "reference": "John 3:16",
+   "title": "Love Without Measure",
+   "group": "daily",
+   "clip": "verse-john-3-16"
+  },
+  {
+   "id": "psalms-23-1",
+   "reference": "Psalms 23:1",
+   "title": "The Good Shepherd",
+   "group": "daily",
+   "clip": "verse-psalms-23-1"
+  },
+  {
+   "id": "joshua-1-9",
+   "reference": "Joshua 1:9",
+   "title": "Walk With Courage",
+   "group": "daily",
+   "clip": "verse-joshua-1-9"
+  },
+  {
+   "id": "isaiah-41-10",
+   "reference": "Isaiah 41:10",
+   "title": "You Are Not Alone",
+   "group": "daily",
+   "clip": "verse-isaiah-41-10"
+  },
+  {
+   "id": "philippians-4-13",
+   "reference": "Philippians 4:13",
+   "title": "Strength for Today",
+   "group": "daily",
+   "clip": "verse-philippians-4-13"
+  },
+  {
+   "id": "matthew-11-28",
+   "reference": "Matthew 11:28",
+   "title": "Come and Rest",
+   "group": "daily",
+   "clip": "verse-matthew-11-28"
+  },
+  {
+   "id": "revelation-21-4",
+   "reference": "Revelation 21:4",
+   "title": "All Things Made New",
+   "group": "daily",
+   "clip": "verse-revelation-21-4"
+  },
+  {
+   "id": "romans-8-28",
+   "reference": "Romans 8:28",
+   "title": "Purpose in Every Season",
+   "group": "daily",
+   "clip": "verse-romans-8-28"
+  },
+  {
+   "id": "psalms-91-11",
+   "reference": "Psalms 91:11",
+   "title": "Under His Care",
+   "group": "daily",
+   "clip": "verse-psalms-91-11"
+  },
+  {
+   "id": "ephesians-6-10",
+   "reference": "Ephesians 6:10",
+   "title": "Stand Strong",
+   "group": "daily",
+   "clip": "verse-ephesians-6-10"
+  },
+  {
+   "id": "isaiah-40-31",
+   "reference": "Isaiah 40:31",
+   "title": "Wings Like Eagles",
+   "group": "daily",
+   "clip": "verse-isaiah-40-31"
+  },
+  {
+   "id": "jeremiah-29-11",
+   "reference": "Jeremiah 29:11",
+   "title": "Thoughts of Peace",
+   "group": "daily",
+   "clip": "verse-jeremiah-29-11"
+  },
+  {
+   "id": "psalms-46-10",
+   "reference": "Psalms 46:10",
+   "title": "Be Still and Know",
+   "group": "daily",
+   "clip": "verse-psalms-46-10"
+  },
+  {
+   "id": "john-14-6",
+   "reference": "John 14:6",
+   "title": "The Way, the Truth, the Life",
+   "group": "daily",
+   "clip": "verse-john-14-6"
+  },
+  {
+   "id": "john-11-25",
+   "reference": "John 11:25",
+   "title": "The Resurrection and the Life",
+   "group": "daily",
+   "clip": "verse-john-11-25"
+  },
+  {
+   "id": "mark-4-39",
+   "reference": "Mark 4:39",
+   "title": "Peace, Be Still",
+   "group": "daily",
+   "clip": "verse-mark-4-39"
+  },
+  {
+   "id": "luke-2-11",
+   "reference": "Luke 2:11",
+   "title": "A Savior Is Born",
+   "group": "daily",
+   "clip": "verse-luke-2-11"
+  },
+  {
+   "id": "psalms-19-1",
+   "reference": "Psalms 19:1",
+   "title": "The Heavens Declare",
+   "group": "daily",
+   "clip": "verse-psalms-19-1"
+  },
+  {
+   "id": "john-8-12",
+   "reference": "John 8:12",
+   "title": "The Light of the World",
+   "group": "daily",
+   "clip": "verse-john-8-12"
+  },
+  {
+   "id": "isaiah-43-2",
+   "reference": "Isaiah 43:2",
+   "title": "Through the Waters",
+   "group": "daily",
+   "clip": "verse-isaiah-43-2"
+  },
+  {
+   "id": "psalms-34-4",
+   "reference": "Psalms 34:4",
+   "title": "Delivered From Fear",
+   "group": "daily",
+   "clip": "verse-psalms-34-4"
+  },
+  {
+   "id": "colossians-3-15",
+   "reference": "Colossians 3:15",
+   "title": "Let Peace Rule",
+   "group": "daily",
+   "clip": "verse-colossians-3-15"
+  },
+  {
+   "id": "philippians-4-6",
+   "reference": "Philippians 4:6",
+   "title": "Don't Be Anxious",
+   "group": "daily",
+   "clip": "verse-philippians-4-6"
+  },
+  {
+   "id": "numbers-6-26",
+   "reference": "Numbers 6:26",
+   "title": "Given Peace",
+   "group": "daily",
+   "clip": "verse-numbers-6-26"
+  },
+  {
+   "id": "hebrews-11-6",
+   "reference": "Hebrews 11:6",
+   "title": "Seek Him Diligently",
+   "group": "daily",
+   "clip": "verse-hebrews-11-6"
+  },
+  {
+   "id": "john-10-28",
+   "reference": "John 10:28",
+   "title": "No One Can Snatch Them",
+   "group": "daily",
+   "clip": "verse-john-10-28"
+  },
+  {
+   "id": "ezekiel-36-26",
+   "reference": "Ezekiel 36:26",
+   "title": "A New Heart",
+   "group": "daily",
+   "clip": "verse-ezekiel-36-26"
+  },
+  {
+   "id": "titus-2-11",
+   "reference": "Titus 2:11",
+   "title": "Grace Has Appeared",
+   "group": "daily",
+   "clip": "verse-titus-2-11"
+  },
+  {
+   "id": "isaiah-64-8",
+   "reference": "Isaiah 64:8",
+   "title": "The Potter's Hand",
+   "group": "daily",
+   "clip": "verse-isaiah-64-8"
+  },
+  {
+   "id": "1-john-4-4",
+   "reference": "1 John 4:4",
+   "title": "Greater Is He",
+   "group": "daily",
+   "clip": "verse-1-john-4-4"
+  },
+  {
+   "id": "rider",
+   "reference": "Revelation 19:11",
+   "title": "Faithful and True",
+   "group": "gallery",
+   "clip": "gallery-rider"
+  },
+  {
+   "id": "david-goliath",
+   "reference": "1 Samuel 17:45",
+   "title": "David and Goliath",
+   "group": "gallery",
+   "clip": "gallery-david-goliath"
+  },
+  {
+   "id": "fourth-man",
+   "reference": "Daniel 3:25",
+   "title": "The Fourth Man in the Fire",
+   "group": "gallery",
+   "clip": "gallery-fourth-man"
+  }
+ ],
+ "prayer": {
+  "clip": "prayer",
+  "chapters": [
+   {
+    "label": "Create",
+    "t": 0
+   },
+   {
+    "label": "Your prayer",
+    "t": 7.5
+   },
+   {
+    "label": "Saved",
+    "t": 21.5
+   },
+   {
+    "label": "Versions",
+    "t": 29
+   }
+  ]
+ }
+}

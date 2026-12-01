@@ -8,63 +8,49 @@
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Sacred Moments">
-  <meta name="theme-color" content="#050505">
+  <meta name="theme-color" content="#06070b">
   <meta name="description" content="Sacred Moments">
   <title>Sacred Moments</title>
-  <link rel="preload" as="image" href="img/john-3-16.webp">
-  <link rel="preload" as="fetch" href="verses.json" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=2">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050505'/%3E%3Cpath d='M32 10v44M18 26h28' stroke='%23f4efe4' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preload" as="image" href="posters/verse-john-3-16.jpg">
+  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2306070b'/%3E%3Cpath d='M32 10v44M18 26h28' stroke='%23f4efe4' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
 </head>
 <body>
-  <div id="boot" aria-hidden="true">
-    <p>Sacred Moments</p>
-  </div>
   <div id="stage" class="stage">
-  <main id="track" class="track" tabindex="0" aria-label="Living art verses"></main>
-  <div id="ui" class="ui" hidden>
-    <header class="topbar">
-      <div class="brand">Sacred Moments</div>
-      <div class="top-right">
-        <div id="counter" class="counter">1 / 30</div>
-        <button type="button" id="openDrawer" class="icon-btn" aria-label="All verses">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
+    <header id="top" class="top">
+      <button type="button" id="menu" class="icon-btn" aria-label="All scenes"><span></span><span></span><span></span></button>
+      <nav class="tabs" role="tablist" aria-label="Preview sections">
+        <button type="button" role="tab" data-view="art" aria-selected="true">Living Art</button>
+        <button type="button" role="tab" data-view="prayer" aria-selected="false">Prayer<i class="new">New</i></button>
+      </nav>
+      <div id="counter" class="counter" aria-live="polite">1 / 33</div>
     </header>
-    <button type="button" class="nav prev" id="prev" aria-label="Previous verse">
+
+    <main id="art" class="view track" tabindex="0" aria-label="Living art scenes"></main>
+
+    <section id="prayer" class="view prayer" aria-label="Prayer tab preview" hidden>
+      <div class="slide" id="prayerSlide"></div>
+      <div id="chips" class="chips" role="group" aria-label="Prayer walkthrough chapters"></div>
+    </section>
+
+    <button type="button" class="nav prev" id="prev" aria-label="Previous scene">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 4.5 8 12l7.5 7.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </button>
-    <button type="button" class="nav next" id="next" aria-label="Next verse">
+    <button type="button" class="nav next" id="next" aria-label="Next scene">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 4.5 16 12l-7.5 7.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </button>
-    <section class="card" id="card">
-      <div class="card-top">
-        <div class="card-heading">
-          <h1 id="ref"></h1>
-          <p id="vtitle"></p>
+
+    <aside id="drawer" class="drawer" hidden>
+      <div class="drawer-sheet" role="dialog" aria-labelledby="drawerTitle">
+        <div class="drawer-handle"></div>
+        <div class="drawer-head">
+          <h2 id="drawerTitle">All scenes</h2>
+          <button type="button" id="closeDrawer" class="icon-btn close" aria-label="Close">×</button>
         </div>
-        <div class="pills" role="tablist" aria-label="Bible translation">
-          <button type="button" role="tab" data-tr="web" aria-selected="true">WEB</button>
-          <button type="button" role="tab" data-tr="bsb" aria-selected="false">BSB</button>
-          <button type="button" role="tab" data-tr="kjv" aria-selected="false">KJV</button>
-        </div>
+        <div id="drawerList" class="drawer-list"></div>
       </div>
-      <p id="text" class="verse-text"></p>
-    </section>
+    </aside>
   </div>
-  <div id="hint" class="hint" hidden>Swipe to explore</div>
-  <aside id="drawer" class="drawer" hidden>
-    <div class="drawer-sheet" role="dialog" aria-labelledby="drawerTitle">
-      <div class="drawer-handle"></div>
-      <div class="drawer-head">
-        <h2 id="drawerTitle">All verses</h2>
-        <button type="button" id="closeDrawer" class="icon-btn close" aria-label="Close">×</button>
-      </div>
-      <div id="drawerList" class="drawer-list"></div>
-    </div>
-  </aside>
-  </div>
-  <script src="app.js?v=2"></script>
+  <script src="app.js?v=3"></script>
 </body>
 </html>
