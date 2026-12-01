@@ -671,7 +671,10 @@
   }
 
   function sizeCanvas(canvas) {
-    const rect = canvas.getBoundingClientRect();
+    // Measure the slide/art/stage box — never window.innerWidth / innerHeight —
+    // so living-art anchors stay aligned on both the desktop 9:16 stage and iPhone.
+    const frame = canvas.closest(".art") || canvas.closest(".slide") || canvas.closest(".stage") || canvas;
+    const rect = frame.getBoundingClientRect();
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
     const w = Math.max(1, Math.round(rect.width * dpr));
     const h = Math.max(1, Math.round(rect.height * dpr));
@@ -869,6 +872,10 @@
     });
 
     window.addEventListener("resize", () => activateCanvases(state.index));
+    const stage = document.getElementById("stage");
+    if (stage && typeof ResizeObserver !== "undefined") {
+      new ResizeObserver(() => activateCanvases(state.index)).observe(stage);
+    }
   }
 
   async function start() {

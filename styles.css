@@ -26,6 +26,18 @@ html, body {
 
 body { min-height: 100dvh; min-height: 100svh; }
 
+/* Mobile / portrait phones: edge-to-edge immersive stage */
+.stage {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  height: 100dvh;
+  height: 100svh;
+  overflow: hidden;
+  background: #050505;
+}
+
 #boot {
   position: fixed;
   inset: 0;
@@ -52,8 +64,8 @@ body { min-height: 100dvh; min-height: 100svh; }
 
 .track {
   display: flex;
-  height: 100dvh;
-  height: 100svh;
+  position: relative;
+  height: 100%;
   width: 100%;
   overflow-x: auto;
   overflow-y: hidden;
@@ -114,7 +126,7 @@ body { min-height: 100dvh; min-height: 100svh; }
 }
 
 .ui {
-  position: fixed;
+  position: absolute;
   inset: 0;
   z-index: 20;
   pointer-events: none;
@@ -282,7 +294,7 @@ body { min-height: 100dvh; min-height: 100svh; }
 }
 
 .hint {
-  position: fixed;
+  position: absolute;
   left: 50%;
   top: 46%;
   transform: translate(-50%, -50%);
@@ -307,7 +319,7 @@ body { min-height: 100dvh; min-height: 100svh; }
 }
 
 .drawer {
-  position: fixed;
+  position: absolute;
   inset: 0;
   z-index: 40;
   background: rgba(0,0,0,0.45);
@@ -428,9 +440,35 @@ body.immersive .topbar { transform: translateY(-8px); }
   .drawer, .drawer-sheet, .topbar, .card, .nav, #boot { transition: none; }
 }
 
-/* Desktop comfort */
-@media (hover: hover) and (min-width: 800px) {
-  .card { max-width: 720px; left: 50%; right: auto; transform: translateX(-50%); width: calc(100% - 48px); }
-  body.immersive .card { transform: translateX(-50%) translateY(12px); }
+/* Desktop / Mac / landscape screens: centered 9:16 portrait stage.
+   min-height: 500px keeps short iPhone-landscape viewports full-bleed
+   instead of shrinking into a tiny postage-stamp frame. */
+@media (min-width: 601px) and (min-height: 500px) {
+  html, body {
+    background: #06070b;
+  }
+  .stage {
+    inset: auto;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: min(94dvh, 920px, calc(92vw * 16 / 9));
+    width: auto;
+    aspect-ratio: 9 / 16;
+    max-width: 92vw;
+    max-height: min(94dvh, 920px);
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.65);
+    background: #050505;
+  }
   .nav { opacity: 0.7; }
+  .card {
+    left: 12px;
+    right: 12px;
+    bottom: 16px;
+    max-width: none;
+    transform: none;
+  }
+  body.immersive .card { transform: translateY(12px); }
 }

@@ -13,13 +13,14 @@
   <title>Sacred Moments</title>
   <link rel="preload" as="image" href="img/john-3-16.webp">
   <link rel="preload" as="fetch" href="verses.json" crossorigin>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=2">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050505'/%3E%3Cpath d='M32 10v44M18 26h28' stroke='%23f4efe4' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
 </head>
 <body>
   <div id="boot" aria-hidden="true">
     <p>Sacred Moments</p>
   </div>
+  <div id="stage" class="stage">
   <main id="track" class="track" tabindex="0" aria-label="Living art verses"></main>
   <div id="ui" class="ui" hidden>
     <header class="topbar">
@@ -63,6 +64,7 @@
       <div id="drawerList" class="drawer-list"></div>
     </div>
   </aside>
-  <script src="app.js"></script>
+  </div>
+  <script src="app.js?v=2"></script>
 </body>
 </html>
